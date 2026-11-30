@@ -21,6 +21,12 @@ Each skill gets a short note about why I use it and what it changed in how my ag
 |------|------|--------|--------|---------------|--------------|
 | [security-audit](third-party/security-audit/) | skill (pinned copy) | trying | third-party ([Cloudflare](https://github.com/cloudflare/security-audit-skill), MIT) | Multi-phase security audits: reconnaissance, coverage-led hunting, adversarial validation by separate agents, machine-readable findings | A single agent reviewing security tends to report guesses as findings; here every candidate is checked by a different agent that tries to disprove it |
 
+### Engineering practices
+
+| Name | Type | Status | Source | What it's for | Why I use it |
+|------|------|--------|--------|---------------|--------------|
+| [ub-mode](third-party/ub-mode/) | skill (pinned copy), run with `/ub-mode` | trying | third-party ([Robert C. Martin](https://github.com/unclebob/ub-mode), MIT) | Disciplined workflow for code changes: TDD, root-cause fixes, small verifiable units, plus measurable gates (CRAP < 10, duplication < 0.8, mutation testing) | Agents ship code that passes its tests but stays complex or under-tested; this adds checks with numbers instead of "looks good" |
+
 **Type:** `skill` = a skill folder in this repo · `plugin` = a Claude Code plugin installed from a marketplace (may bundle skills, commands and MCP servers)
 
 **Status:** `active` = in regular use · `trying` = being evaluated · `retired` = no longer used (kept for reference)
